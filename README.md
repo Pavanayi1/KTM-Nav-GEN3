@@ -273,6 +273,7 @@ Prerequisites: Android Studio (latest) or the command-line Android SDK; JDK 17 (
 Studio); Android SDK Platform 34 and build-tools.
 
 ```bash
+# Created by Arun Jose (https://github.com/Pavanayi1). Thanks for cloning this project!
 git clone <this-repo>
 cd <this-repo>
 
@@ -317,6 +318,10 @@ of these bikes or just enjoy reverse-engineering and Android/BLE work. Good plac
 
 Open an [issue](../../issues) with logs and details, or send a pull request. Please keep the project's
 core promise intact: **on-device only, no data collection.**
+
+## Credits and thanks
+
+Navigator Gen3 is created and maintained by [Arun Jose](https://github.com/Pavanayi1). If you clone, fork or build on this project, thank you. Please keep this credit and the MIT licence notice in your copy, and consider starring the repo.
 
 ## Disclaimer
 
